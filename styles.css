@@ -1,0 +1,150 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    
+
+
+    display: block;
+   
+    background-size: cover;
+}
+
+.sub-title {
+    display: grid;
+   
+    margin-left: 28%;
+
+    color: white;
+}
+
+.achethree {
+    margin-top: -15px;
+}
+
+
+
+.container {
+    display: fit-content;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 100%;
+    padding: 25px;
+    border-radius: 10px;
+    margin-left: 29%;
+    background-color: #8652B6;
+    margin-bottom: 5%;
+    
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+    border: none;
+}
+
+label {
+    display: block;
+    border: none;
+    color: white;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+select:focus {
+    outline: none;
+    border-color: #8652B6;
+}
+
+.div1 {
+    display: grid;
+}
+
+.div2 {
+    display: grid;
+}
+
+/* Make the message area span both columns and sit below the two column inputs */
+.msg {
+    grid-column: 1 / -1;
+    display: block;
+}
+
+.msg textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border-radius: 5px;
+    resize: horizontal;
+}
+
+.enterButton[type="submit"] {
+    display: flex;
+    
+}
+
+.enterButton input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 205%;
+    padding: 15px;
+}
+
+/* Responsive: stack columns on narrow screens */
+@media (max-width: 412px) {
+    .container {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    form {
+        grid-template-columns: 1fr;
+    }
+    .enterButton {
+        
+    }
+}
+
+/* On large (desktop) screens use the provided desktop image as the container background
+   and provide a fallback solid color. If you want an exact color-match instead of
+   using the image, sample a pixel with the browser devtools color picker and replace
+   the hex value below. */
+@media (min-width: 1350px) {
+    .container {
+        /* Layer a subtle radial gradient on top-left over the image to lighten that area */
+        background-image: radial-gradient(1200px 800px at 15% 10%, rgba(255,255,255,0.55), rgba(255,255,255,0.15) 40%, rgba(255,255,255,0) 70%), url('design/Desktop_1350px.jpg');
+        background-size: cover, cover;
+        background-position: left top, center;
+        background-repeat: no-repeat, no-repeat;
+        /* fallback color — replace with sampled HEX to exactly match the image */
+        background-color: #f4f3f6;
+    }
+}
+
+.grid {
+    display: grid;
+    width: 100%;
+}
